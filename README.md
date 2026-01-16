@@ -6,7 +6,7 @@
 - **Email Vinci :** yassir.amrani@student.vinci.be
 
 ## URL du projet
-- **URL GitHub :** [Laisse vide pour l'instant, on le mettra plus tard]
+- **URL GitHub :** https://github.com/yassir-amrani-vinci/test-examen-devops
 
 ## Explication du code
 Ce projet implémente une fonction de validation de mot de passe dans le fichier passwordChecker.js en suivant la méthodologie TDD. La fonction vérifie la longueur (min 8), la présence d'un chiffre, d'un caractère spécial et l'absence de la chaîne "IPL".
